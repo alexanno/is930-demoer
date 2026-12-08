@@ -1,5 +1,5 @@
 {
-  "name": "kartpalett",
+  "name": "kartfarge",
   "version": "1.0.0",
   "description": "Fargeskalaer for tematiske kart og datavisualisering: 75 skalaer fra ColorBrewer, CARTOColors, Viridis og Okabe–Ito med HEX-koder, fargeblind-sjekk og eksport til CSS/JSON/matplotlib.",
   "author": { "name": "Alexander Salveson Nossum" },

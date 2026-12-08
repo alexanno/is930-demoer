@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""kartpalett – slå opp fargeskalaer for tematiske kart.
+"""kartfarge – slå opp fargeskalaer for tematiske kart.
 
 Kun standardbiblioteket; kjør med `uv run palett.py ...` eller `python3 palett.py ...`.
 

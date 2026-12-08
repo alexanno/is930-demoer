@@ -2,7 +2,7 @@ import json, re, subprocess, sys, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "plugins/kartpalett/skills/fargeskalaer"
+SKILL = ROOT / "plugins/kartfarge/skills/fargeskalaer"
 HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
@@ -20,7 +20,7 @@ class Data(unittest.TestCase):
                 self.assertTrue(all(HEX.match(c) for c in cols), s["name"])
 
     def test_manifests_parse(self):
-        for p in [".claude-plugin/marketplace.json", "plugins/kartpalett/.claude-plugin/plugin.json"]:
+        for p in [".claude-plugin/marketplace.json", "plugins/kartfarge/.claude-plugin/plugin.json"]:
             json.loads((ROOT / p).read_text())
 
     def test_skill_frontmatter(self):

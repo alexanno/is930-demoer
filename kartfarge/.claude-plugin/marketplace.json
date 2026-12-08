@@ -1,11 +1,11 @@
 {
-  "name": "kartpalett",
+  "name": "kartfarge",
   "owner": { "name": "Alexander Salveson Nossum" },
-  "metadata": { "description": "Kartpalett – fargeskalaer for tematiske kart, som plugin for AI-agenter." },
+  "metadata": { "description": "Kartfarge – fargeskalaer for tematiske kart, som plugin for AI-agenter." },
   "plugins": [
     {
-      "name": "kartpalett",
-      "source": "./plugins/kartpalett",
+      "name": "kartfarge",
+      "source": "./plugins/kartfarge",
       "description": "Velg riktig fargeskala for tematiske kart: ColorBrewer, CARTOColors, Viridis og Okabe–Ito med HEX, CVD-sjekk og eksport.",
       "version": "1.0.0",
       "category": "visualization",
